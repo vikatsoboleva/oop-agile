@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\bin\Debug\net10.0\oop_1.exe
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\bin\Debug\net10.0\oop_1.deps.json
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\bin\Debug\net10.0\oop_1.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\bin\Debug\net10.0\oop_1.dll
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\bin\Debug\net10.0\oop_1.pdb
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\oop_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\oop_1.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\oop_1.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\oop_1.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\oop_1.dll
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\refint\oop_1.dll
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\oop_1.pdb
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\oop_1.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\ООП\oop_1\oop_1\obj\Debug\net10.0\ref\oop_1.dll
